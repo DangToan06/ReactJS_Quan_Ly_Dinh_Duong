@@ -10,6 +10,7 @@ import {
   changeTypeEdit,
   getDetailFood,
 } from "../../redux/slices/modalFood.slice";
+import { changePage } from "../../redux/slices/food.slice";
 
 export default function ListFood() {
   const {

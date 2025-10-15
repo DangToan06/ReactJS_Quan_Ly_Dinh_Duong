@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { useAppDispatch, useAppSelector } from "../hooks/useRedux";
 import type { AccountI, RecipeI } from "../utils/type.util";
 import { editRecipes, statusPage } from "../redux/slices/recipes.slice";
+import { editFavorite } from "../api/account.api";
 
 type PropType = {
   recipe: RecipeI;
@@ -27,17 +28,25 @@ export default function ItemRecipeCart({ recipe }: PropType) {
     if (accountNow && accountNow.favorites?.includes(recipe.id)) {
       setLiked(true);
     }
-  }, [accountNow, recipe.id]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
-  const handleLikeToggle = () => {
+  const handleLikeToggle = (id: number) => {
     if (accountNow) {
       if (liked) {
         setLiked(false);
         setLikes((prev) => prev - 1);
+        accountNow.favorites = accountNow.favorites?.filter(
+          (item) => item !== id
+        );
+        localStorage.setItem("token", JSON.stringify(accountNow));
       } else {
         setLiked(true);
         setLikes((prev) => prev + 1);
+        accountNow.favorites = [...(accountNow.favorites || []), id];
+        localStorage.setItem("token", JSON.stringify(accountNow));
       }
+      dispatch(editFavorite({ userId: accountNow.id, recipeId: id }));
     }
   };
 
@@ -75,7 +84,10 @@ export default function ItemRecipeCart({ recipe }: PropType) {
                 {recipe.name}
               </button>
               <div className="flex items-center gap-2 ml-4">
-                <button className="cursor-pointer" onClick={handleLikeToggle}>
+                <button
+                  className="cursor-pointer"
+                  onClick={() => handleLikeToggle(recipe.id)}
+                >
                   {liked ? (
                     <HeartFilled style={{ color: "red" }} />
                   ) : (

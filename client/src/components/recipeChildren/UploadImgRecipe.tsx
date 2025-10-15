@@ -6,13 +6,14 @@ import {
   PlusOutlined,
   UserOutlined,
 } from "@ant-design/icons";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Select, Upload } from "antd";
 import type { GetProp, UploadFile, UploadProps } from "antd";
 import ImgCrop from "antd-img-crop";
 import { useAppDispatch, useAppSelector } from "../../hooks/useRedux";
 import { createNewRecipes } from "../../redux/slices/recipes.slice";
 import type { AccountI } from "../../utils/type.util";
+import { getAllCategory } from "../../api/category.api";
 
 type FileType = Parameters<GetProp<UploadProps, "beforeUpload">>[0];
 
@@ -20,6 +21,13 @@ export default function UploadImgRecipe() {
   const { data: categories } = useAppSelector((state) => state.category);
   const { recipe, isAdd, newRecipes } = useAppSelector((state) => state.recipe);
   const dispatch = useAppDispatch();
+
+  useEffect(() => {
+    if (categories.length === 0) {
+      dispatch(getAllCategory());
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const CLOUD_NAME = import.meta.env.VITE_CLOUD_NAME;
   const UPLOAD_PRESET = import.meta.env.VITE_UPLOAD_PRESET;

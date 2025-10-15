@@ -17,3 +17,20 @@ export const createAccount = createAsyncThunk(
     return response.data;
   }
 );
+
+export const editFavorite = createAsyncThunk(
+  "account/editFavorite",
+  async ({ userId, recipeId }: { userId: number; recipeId: number }) => {
+    const { data: user } = await axiosInstance.get(`users/${userId}`);
+
+    const newFavorites = user.favorites.includes(recipeId)
+      ? user.favorites.filter((id: number) => id !== recipeId)
+      : [...user.favorites, recipeId];
+
+    await axiosInstance.patch(`users/${userId}`, {
+      favorites: newFavorites,
+    });
+
+    return { userId, recipeId };
+  }
+);

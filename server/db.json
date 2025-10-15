@@ -8,7 +8,6 @@
       "favorites": [
         1,
         2,
-        3,
         4,
         5
       ]
@@ -33,62 +32,480 @@
   "categories": [
     {
       "id": 1,
-      "name": "vegetarian",
-      "description": "Dishes that do not include meat, fish, or poultry, suitable for vegetarians."
+      "name": "chay",
+      "description": "Các món ăn không bao gồm thịt, cá hoặc gia cầm, phù hợp cho người ăn chay."
     },
     {
       "id": 2,
-      "name": "appetizer",
-      "description": "Small dishes served before the main course to stimulate the appetite."
+      "name": "khai vị",
+      "description": "Những món ăn nhỏ được phục vụ trước món chính để kích thích vị giác."
     },
     {
       "id": 3,
-      "name": "vegan",
-      "description": "Plant-based recipes with no animal products, including dairy and eggs."
+      "name": "thuần chay",
+      "description": "Các công thức nấu ăn hoàn toàn từ thực vật, không chứa sản phẩm từ động vật như sữa hay trứng."
     },
     {
       "id": 4,
-      "name": "main course",
-      "description": "The main dish in a meal, often more substantial and filling."
+      "name": "món chính",
+      "description": "Món ăn chính trong bữa ăn, thường có khẩu phần lớn và no hơn."
     },
     {
       "id": 5,
-      "name": "dessert",
-      "description": "Sweet dishes typically served at the end of a meal."
+      "name": "tráng miệng",
+      "description": "Các món ngọt thường được phục vụ vào cuối bữa ăn."
     },
     {
       "id": 6,
-      "name": "low-carb",
-      "description": "Recipes with reduced carbohydrate content, often for weight or sugar control."
+      "name": "ít carb",
+      "description": "Các món ăn có hàm lượng carbohydrate thấp, thường dùng để kiểm soát cân nặng hoặc lượng đường trong máu."
     },
     {
       "id": 7,
-      "name": "gluten-free",
-      "description": "Meals made without gluten, suitable for those with gluten intolerance."
+      "name": "không gluten",
+      "description": "Các món ăn không chứa gluten, phù hợp cho người không dung nạp gluten."
     },
     {
       "id": 8,
-      "name": "breakfast",
-      "description": "Recipes designed for the first meal of the day."
+      "name": "bữa sáng",
+      "description": "Các công thức món ăn dành cho bữa ăn đầu tiên trong ngày."
     },
     {
       "id": 9,
       "name": "salad",
-      "description": "Cold or warm dishes primarily composed of vegetables, fruits, and other ingredients."
+      "description": "Các món ăn lạnh hoặc ấm, chủ yếu gồm rau, trái cây và các nguyên liệu khác."
     },
     {
       "id": 10,
-      "name": "soup",
-      "description": "Liquid-based dishes, either hot or cold, made with a variety of ingredients."
+      "name": "súp",
+      "description": "Các món dạng lỏng, có thể nóng hoặc lạnh, được chế biến từ nhiều nguyên liệu khác nhau."
+    }
+  ],
+  "foods": [
+    {
+      "id": 1,
+      "name": "Ackee, đóng hộp, để ráo",
+      "source": "Alice",
+      "category": "Rau củ",
+      "quantity": "100g",
+      "macronutrients": {
+        "energy": 151,
+        "carbohydrate": 0.8,
+        "fat": 15.2,
+        "protein": 2.9
+      },
+      "micronutrients": {
+        "cholesterol": 0,
+        "fiber": null,
+        "sodium": 240,
+        "water": 76.7,
+        "vitaminA": null,
+        "vitaminB6": 0.06,
+        "vitaminB12": 0,
+        "vitaminC": 30,
+        "vitaminD": 0,
+        "vitaminE": null,
+        "vitaminK": null,
+        "starch": 0,
+        "lactose": 0,
+        "alcohol": null,
+        "caffeine": null,
+        "sugars": 0.8,
+        "calcium": 35,
+        "iron": 0.7,
+        "magnesium": 40,
+        "phosphorus": 47,
+        "potassium": 270,
+        "zinc": 0.6,
+        "copper": 0.27,
+        "fluoride": null,
+        "manganese": null,
+        "selenium": null,
+        "thiamin": 0.03,
+        "riboflavin": 0.07,
+        "niacin": 0.6,
+        "pantothenicAcid": null,
+        "folateTotal": 41,
+        "folicAcid": null,
+        "fattyAcidsTrans": 0,
+        "fattyAcidsSaturated": null,
+        "fattyAcidsMonounsaturated": null,
+        "fattyAcidsPolyunsaturated": null,
+        "chloride": 340
+      }
+    },
+    {
+      "id": 2,
+      "name": "Chuối, tươi",
+      "source": "Bob",
+      "category": "Trái cây",
+      "quantity": "100g",
+      "macronutrients": {
+        "energy": 89,
+        "carbohydrate": 22.8,
+        "fat": 0.3,
+        "protein": 1.1
+      },
+      "micronutrients": {
+        "cholesterol": 0,
+        "fiber": 2.6,
+        "sodium": 1,
+        "water": 74.9,
+        "vitaminA": 64,
+        "vitaminB6": 0.37,
+        "vitaminB12": 0,
+        "vitaminC": 8.7,
+        "vitaminD": 0,
+        "vitaminE": 0.1,
+        "vitaminK": 0.5,
+        "starch": null,
+        "lactose": 0,
+        "alcohol": null,
+        "caffeine": null,
+        "sugars": 12.2,
+        "calcium": 5,
+        "iron": 0.3,
+        "magnesium": 27,
+        "phosphorus": 22,
+        "potassium": 358,
+        "zinc": 0.15,
+        "copper": 0.08,
+        "fluoride": null,
+        "manganese": 0.27,
+        "selenium": 1,
+        "thiamin": 0.03,
+        "riboflavin": 0.07,
+        "niacin": 0.67,
+        "pantothenicAcid": 0.33,
+        "folateTotal": 20,
+        "folicAcid": null,
+        "fattyAcidsTrans": 0,
+        "fattyAcidsSaturated": 0.11,
+        "fattyAcidsMonounsaturated": 0.03,
+        "fattyAcidsPolyunsaturated": 0.07,
+        "chloride": 50
+      }
+    },
+    {
+      "id": 3,
+      "name": "Ức gà nướng",
+      "source": "Charlie",
+      "category": "Đạm",
+      "quantity": "100g",
+      "macronutrients": {
+        "energy": 165,
+        "carbohydrate": 0,
+        "fat": 3.6,
+        "protein": 31
+      },
+      "micronutrients": {
+        "cholesterol": 85,
+        "fiber": null,
+        "sodium": 74,
+        "water": 65.3,
+        "vitaminA": 13,
+        "vitaminB6": 0.64,
+        "vitaminB12": 0.3,
+        "vitaminC": 0,
+        "vitaminD": 0.1,
+        "vitaminE": 0.3,
+        "vitaminK": null,
+        "starch": null,
+        "lactose": 0,
+        "alcohol": null,
+        "caffeine": null,
+        "sugars": 0,
+        "calcium": 15,
+        "iron": 1,
+        "magnesium": 29,
+        "phosphorus": 220,
+        "potassium": 256,
+        "zinc": 1,
+        "copper": 0.04,
+        "fluoride": null,
+        "manganese": null,
+        "selenium": 27.6,
+        "thiamin": 0.07,
+        "riboflavin": 0.1,
+        "niacin": 13.7,
+        "pantothenicAcid": 1.1,
+        "folateTotal": 4,
+        "folicAcid": null,
+        "fattyAcidsTrans": 0,
+        "fattyAcidsSaturated": 1,
+        "fattyAcidsMonounsaturated": 1.2,
+        "fattyAcidsPolyunsaturated": 0.7,
+        "chloride": 60
+      }
+    },
+    {
+      "id": 4,
+      "name": "Yến mạch nấu chín",
+      "source": "Daisy",
+      "category": "Ngũ cốc",
+      "quantity": "100g",
+      "macronutrients": {
+        "energy": 71,
+        "carbohydrate": 12,
+        "fat": 1.5,
+        "protein": 2.5
+      },
+      "micronutrients": {
+        "cholesterol": 0,
+        "fiber": 1.7,
+        "sodium": 49,
+        "water": 84,
+        "vitaminA": null,
+        "vitaminB6": 0.03,
+        "vitaminB12": 0,
+        "vitaminC": 0,
+        "vitaminD": 0,
+        "vitaminE": 0.1,
+        "vitaminK": null,
+        "starch": null,
+        "lactose": 0,
+        "alcohol": null,
+        "caffeine": null,
+        "sugars": 0.5,
+        "calcium": 80,
+        "iron": 0.9,
+        "magnesium": 27,
+        "phosphorus": 77,
+        "potassium": 61,
+        "zinc": 0.7,
+        "copper": 0.05,
+        "fluoride": null,
+        "manganese": 0.5,
+        "selenium": null,
+        "thiamin": 0.07,
+        "riboflavin": 0.06,
+        "niacin": 0.2,
+        "pantothenicAcid": null,
+        "folateTotal": 6,
+        "folicAcid": null,
+        "fattyAcidsTrans": 0,
+        "fattyAcidsSaturated": 0.3,
+        "fattyAcidsMonounsaturated": 0.5,
+        "fattyAcidsPolyunsaturated": 0.3,
+        "chloride": 30
+      }
+    },
+    {
+      "id": 5,
+      "name": "Hạnh nhân, sống",
+      "source": "Eve",
+      "category": "Hạt",
+      "quantity": "100g",
+      "macronutrients": {
+        "energy": 579,
+        "carbohydrate": 21.6,
+        "fat": 49.9,
+        "protein": 21.1
+      },
+      "micronutrients": {
+        "cholesterol": 0,
+        "fiber": 12.5,
+        "sodium": 1,
+        "water": 4.4,
+        "vitaminA": 1,
+        "vitaminB6": 0.14,
+        "vitaminB12": 0,
+        "vitaminC": 0,
+        "vitaminD": 0,
+        "vitaminE": 25.6,
+        "vitaminK": 0,
+        "starch": null,
+        "lactose": 0,
+        "alcohol": null,
+        "caffeine": null,
+        "sugars": 4.4,
+        "calcium": 269,
+        "iron": 3.7,
+        "magnesium": 270,
+        "phosphorus": 481,
+        "potassium": 733,
+        "zinc": 3.1,
+        "copper": 1,
+        "fluoride": null,
+        "manganese": 2.2,
+        "selenium": 4,
+        "thiamin": 0.21,
+        "riboflavin": 1.14,
+        "niacin": 3.4,
+        "pantothenicAcid": 0.47,
+        "folateTotal": 44,
+        "folicAcid": null,
+        "fattyAcidsTrans": 0,
+        "fattyAcidsSaturated": 3.7,
+        "fattyAcidsMonounsaturated": 31.6,
+        "fattyAcidsPolyunsaturated": 12.3,
+        "chloride": 45
+      }
+    },
+    {
+      "id": 6,
+      "name": "Rau chân vịt, tươi",
+      "source": "Frank",
+      "category": "Rau củ",
+      "quantity": "100g",
+      "macronutrients": {
+        "energy": 23,
+        "carbohydrate": 3.6,
+        "fat": 0.4,
+        "protein": 2.9
+      },
+      "micronutrients": {
+        "cholesterol": 0,
+        "fiber": 2.2,
+        "sodium": 79,
+        "water": 91.4,
+        "vitaminA": 469,
+        "vitaminB6": 0.19,
+        "vitaminB12": 0,
+        "vitaminC": 28,
+        "vitaminD": 0,
+        "vitaminE": 2,
+        "vitaminK": 483,
+        "starch": null,
+        "lactose": 0,
+        "alcohol": null,
+        "caffeine": null,
+        "sugars": 0.4,
+        "calcium": 99,
+        "iron": 2.7,
+        "magnesium": 79,
+        "phosphorus": 49,
+        "potassium": 558,
+        "zinc": 0.5,
+        "copper": 0.13,
+        "fluoride": null,
+        "manganese": 0.9,
+        "selenium": 1,
+        "thiamin": 0.08,
+        "riboflavin": 0.19,
+        "niacin": 0.7,
+        "pantothenicAcid": 0.07,
+        "folateTotal": 194,
+        "folicAcid": null,
+        "fattyAcidsTrans": 0,
+        "fattyAcidsSaturated": 0.06,
+        "fattyAcidsMonounsaturated": 0.01,
+        "fattyAcidsPolyunsaturated": 0.16,
+        "chloride": 55
+      }
+    },
+    {
+      "id": 7,
+      "name": "Sữa nguyên kem",
+      "source": "Grace",
+      "category": "Sữa & chế phẩm",
+      "quantity": "100ml",
+      "macronutrients": {
+        "energy": 61,
+        "carbohydrate": 4.8,
+        "fat": 3.3,
+        "protein": 3.2
+      },
+      "micronutrients": {
+        "cholesterol": 14,
+        "fiber": null,
+        "sodium": 43,
+        "water": 88.1,
+        "vitaminA": 46,
+        "vitaminB6": 0.04,
+        "vitaminB12": 0.45,
+        "vitaminC": 0.9,
+        "vitaminD": 0.1,
+        "vitaminE": 0.1,
+        "vitaminK": null,
+        "starch": null,
+        "lactose": 4.8,
+        "alcohol": null,
+        "caffeine": null,
+        "sugars": 4.8,
+        "calcium": 113,
+        "iron": 0.03,
+        "magnesium": 10,
+        "phosphorus": 84,
+        "potassium": 132,
+        "zinc": 0.4,
+        "copper": 0.02,
+        "fluoride": null,
+        "manganese": null,
+        "selenium": 1,
+        "thiamin": 0.04,
+        "riboflavin": 0.18,
+        "niacin": 0.1,
+        "pantothenicAcid": 0.35,
+        "folateTotal": 5,
+        "folicAcid": null,
+        "fattyAcidsTrans": 0.1,
+        "fattyAcidsSaturated": 1.9,
+        "fattyAcidsMonounsaturated": 0.8,
+        "fattyAcidsPolyunsaturated": 0.1,
+        "chloride": 100
+      }
+    },
+    {
+      "id": 8,
+      "name": "Cơm trắng, đã nấu chín",
+      "source": "Hannah",
+      "category": "Ngũ cốc",
+      "quantity": "100g",
+      "macronutrients": {
+        "energy": 130,
+        "carbohydrate": 28.2,
+        "fat": 0.3,
+        "protein": 2.7
+      },
+      "micronutrients": {
+        "cholesterol": 0,
+        "fiber": 0.4,
+        "sodium": 1,
+        "water": 68.4,
+        "vitaminA": null,
+        "vitaminB6": 0.09,
+        "vitaminB12": 0,
+        "vitaminC": 0,
+        "vitaminD": 0,
+        "vitaminE": 0.1,
+        "vitaminK": null,
+        "starch": 27.9,
+        "lactose": 0,
+        "alcohol": null,
+        "caffeine": null,
+        "sugars": 0.1,
+        "calcium": 10,
+        "iron": 0.2,
+        "magnesium": 12,
+        "phosphorus": 43,
+        "potassium": 35,
+        "zinc": 0.4,
+        "copper": 0.04,
+        "fluoride": null,
+        "manganese": 0.6,
+        "selenium": 7,
+        "thiamin": 0.02,
+        "riboflavin": 0.01,
+        "niacin": 0.4,
+        "pantothenicAcid": 0.3,
+        "folateTotal": 8,
+        "folicAcid": null,
+        "fattyAcidsTrans": 0,
+        "fattyAcidsSaturated": 0.1,
+        "fattyAcidsMonounsaturated": 0.1,
+        "fattyAcidsPolyunsaturated": 0.1,
+        "chloride": 40
+      }
     }
   ],
   "recipes": [
     {
       "id": 1,
-      "coverSrc": "https://picsum.photos/600/400?random=1",
-      "name": "Turmeric Roasted Cauliflower Salad (lowfodmap)",
-      "description": "Roasted cauliflower with turmeric, low calorie and full of flavor.",
-      "author": "alice",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501248/salad-bap-cai.1_v24xd2.webp",
+      "name": "Salad Bắp Cải Nướng Nghệ (ít FODMAP)",
+      "description": "Bắp cải nướng với nghệ, ít calo và đầy hương vị.",
+      "author": "Alice",
       "totalTime": "00:40",
       "preparationTime": "00:40",
       "finalWeight": 978.8,
@@ -96,9 +513,9 @@
       "ingredients": [
         {
           "id": 1,
-          "name": "Ackee, canned, drained",
+          "name": "Quả ackee đóng hộp, đã ráo",
           "source": "Alice",
-          "category": "Vegetables",
+          "category": "Rau củ",
           "quantity": "100g",
           "macronutrients": {
             "energy": 151,
@@ -148,9 +565,9 @@
         },
         {
           "id": 2,
-          "name": "Banana, raw",
+          "name": "Chuối tươi",
           "source": "Bob",
-          "category": "Fruits",
+          "category": "Trái cây",
           "quantity": "100g",
           "macronutrients": {
             "energy": 89,
@@ -202,7 +619,7 @@
       "cookingMethods": [
         {
           "id": 1,
-          "contents": "Step 1 Heat the oven to 200C/fan 180C/gas 6. Put the cauliflower in an ovenproof dish or tin."
+          "contents": "Bước 1 Làm nóng lò nướng ở 200°C/quạt 180°C/khí gas 6. Cho bắp cải vào khay nướng chịu nhiệt."
         }
       ],
       "category": [
@@ -217,9 +634,9 @@
     },
     {
       "id": 2,
-      "coverSrc": "https://picsum.photos/600/400?random=2",
-      "name": "Grilled Lemon Garlic Salmon",
-      "description": "Juicy grilled salmon marinated with lemon and garlic.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501249/ca-hoi-nuong-bo-toi-noi-chien-khong-dau-1_fwplbq.webp",
+      "name": "Cá hồi nướng chanh tỏi",
+      "description": "Cá hồi nướng mọng nước ướp với chanh và tỏi.",
       "author": "John Miller",
       "totalTime": "00:25",
       "preparationTime": "00:10",
@@ -228,9 +645,9 @@
       "ingredients": [
         {
           "id": 3,
-          "name": "Chicken breast, grilled",
+          "name": "Ức gà nướng",
           "source": "Charlie",
-          "category": "Protein",
+          "category": "Chất đạm",
           "quantity": "100g",
           "macronutrients": {
             "energy": 165,
@@ -280,9 +697,9 @@
         },
         {
           "id": 4,
-          "name": "Oatmeal, cooked",
+          "name": "Yến mạch nấu chín",
           "source": "Daisy",
-          "category": "Grains",
+          "category": "Ngũ cốc",
           "quantity": "100g",
           "macronutrients": {
             "energy": 71,
@@ -334,7 +751,7 @@
       "cookingMethods": [
         {
           "id": 2,
-          "contents": "Step 1 Mix lemon juice, garlic and olive oil, marinate salmon for 10 minutes then grill both sides."
+          "contents": "Bước 1 Trộn nước cốt chanh, tỏi và dầu ô liu, ướp cá hồi 10 phút rồi nướng cả hai mặt."
         }
       ],
       "category": [
@@ -348,9 +765,9 @@
     },
     {
       "id": 3,
-      "coverSrc": "https://picsum.photos/600/400?random=3",
-      "name": "Avocado Toast with Poached Egg",
-      "description": "Healthy and simple breakfast with creamy avocado and soft poached egg.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501248/banh-mi-kep-trung_wsmm45.webp",
+      "name": "Bánh mì nướng bơ với trứng luộc",
+      "description": "Bữa sáng lành mạnh đơn giản với bơ béo ngậy và trứng luộc mềm.",
       "author": "Emma Watson",
       "totalTime": "00:15",
       "preparationTime": "00:10",
@@ -359,9 +776,9 @@
       "ingredients": [
         {
           "id": 5,
-          "name": "Almonds, raw",
+          "name": "Hạnh nhân sống",
           "source": "Eve",
-          "category": "Nuts",
+          "category": "Các loại hạt",
           "quantity": "100g",
           "macronutrients": {
             "energy": 579,
@@ -411,9 +828,9 @@
         },
         {
           "id": 6,
-          "name": "Spinach, raw",
+          "name": "Rau bina tươi",
           "source": "Frank",
-          "category": "Vegetables",
+          "category": "Rau củ",
           "quantity": "100g",
           "macronutrients": {
             "energy": 23,
@@ -465,7 +882,7 @@
       "cookingMethods": [
         {
           "id": 3,
-          "contents": "Step 1 Toast the bread, mash avocado, and top with poached egg and salt."
+          "contents": "Bước 1 Nướng bánh mì, nghiền bơ, topping với trứng luộc và muối."
         }
       ],
       "category": [
@@ -479,9 +896,9 @@
     },
     {
       "id": 4,
-      "coverSrc": "https://picsum.photos/600/400?random=4",
-      "name": "Coconut Chicken Curry",
-      "description": "Rich and creamy curry with coconut milk and tender chicken.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501249/Cach_nau_ca_ri_ga_nuoc_cot_dua_8_26a3942ff0_ahdrci.webp",
+      "name": "Cà ri gà dừa",
+      "description": "Món cà ri đậm đà béo ngậy với nước cốt dừa và gà mềm.",
       "author": "Aisha Patel",
       "totalTime": "01:00",
       "preparationTime": "00:20",
@@ -490,9 +907,9 @@
       "ingredients": [
         {
           "id": 7,
-          "name": "Milk, whole",
+          "name": "Sữa tươi nguyên kem",
           "source": "Grace",
-          "category": "Dairy",
+          "category": "Sữa và sản phẩm từ sữa",
           "quantity": "100ml",
           "macronutrients": {
             "energy": 61,
@@ -542,9 +959,9 @@
         },
         {
           "id": 8,
-          "name": "Rice, white, cooked",
+          "name": "Cơm trắng nấu chín",
           "source": "Hannah",
-          "category": "Grains",
+          "category": "Ngũ cốc",
           "quantity": "100g",
           "macronutrients": {
             "energy": 130,
@@ -596,7 +1013,7 @@
       "cookingMethods": [
         {
           "id": 4,
-          "contents": "Step 1 Cook chicken with curry paste, add coconut milk and simmer for 30 minutes."
+          "contents": "Bước 1 Xào gà với bột cà ri, thêm nước cốt dừa và hầm trong 30 phút."
         }
       ],
       "category": [
@@ -610,9 +1027,9 @@
     },
     {
       "id": 5,
-      "coverSrc": "https://picsum.photos/600/400?random=5",
-      "name": "Beef and Broccoli Stir Fry",
-      "description": "Quick Asian-style stir fry with beef, broccoli and soy sauce.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501249/bong-c%E1%BA%A3i-tr%E1%BA%AFng-xao-th%E1%BB%8Bt-bo-recipe-main-photo_hlxr2i.webp",
+      "name": "Thịt bò xào bông cải",
+      "description": "Món xào nhanh kiểu Á với thịt bò, bông cải và nước tương.",
       "author": "Li Wei",
       "totalTime": "00:30",
       "preparationTime": "00:15",
@@ -621,9 +1038,9 @@
       "ingredients": [
         {
           "id": 8,
-          "name": "Rice, white, cooked",
+          "name": "Cơm trắng nấu chín",
           "source": "Hannah",
-          "category": "Grains",
+          "category": "Ngũ cốc",
           "quantity": "100g",
           "macronutrients": {
             "energy": 130,
@@ -673,9 +1090,9 @@
         },
         {
           "id": 1,
-          "name": "Ackee, canned, drained",
+          "name": "Quả ackee đóng hộp, đã ráo",
           "source": "Alice",
-          "category": "Vegetables",
+          "category": "Rau củ",
           "quantity": "100g",
           "macronutrients": {
             "energy": 151,
@@ -727,7 +1144,7 @@
       "cookingMethods": [
         {
           "id": 5,
-          "contents": "Step 1 Stir fry beef until brown, add broccoli and sauce, cook until tender."
+          "contents": "Bước 1 Xào thịt bò đến khi nâu, thêm bông cải và nước sốt, nấu đến khi mềm."
         }
       ],
       "category": [
@@ -742,9 +1159,9 @@
     },
     {
       "id": 6,
-      "coverSrc": "https://picsum.photos/600/400?random=6",
-      "name": "Creamy Veggie Pasta",
-      "description": "Pasta tossed in creamy sauce with colorful vegetables.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501248/mi_y_xong_khoi_8d803f2321d74c0aa9589a12657a1d52_small_rg7418.webp",
+      "name": "Mỳ Ý kem rau củ",
+      "description": "Mỳ Ý trộn với sốt kem và rau củ đầy màu sắc.",
       "author": "Sophia Brown",
       "totalTime": "00:35",
       "preparationTime": "00:15",
@@ -753,9 +1170,9 @@
       "ingredients": [
         {
           "id": 1,
-          "name": "Ackee, canned, drained",
+          "name": "Quả ackee đóng hộp, đã ráo",
           "source": "Alice",
-          "category": "Vegetables",
+          "category": "Rau củ",
           "quantity": "100g",
           "macronutrients": {
             "energy": 151,
@@ -805,9 +1222,9 @@
         },
         {
           "id": 3,
-          "name": "Chicken breast, grilled",
+          "name": "Ức gà nướng",
           "source": "Charlie",
-          "category": "Protein",
+          "category": "Chất đạm",
           "quantity": "100g",
           "macronutrients": {
             "energy": 165,
@@ -859,7 +1276,7 @@
       "cookingMethods": [
         {
           "id": 6,
-          "contents": "Step 1 Boil pasta, cook veggies, mix with sauce and serve warm."
+          "contents": "Bước 1 Luộc mì Ý, nấu rau củ, trộn với sốt và dùng nóng."
         }
       ],
       "category": [
@@ -874,9 +1291,9 @@
     },
     {
       "id": 7,
-      "coverSrc": "https://picsum.photos/600/400?random=7",
-      "name": "Spicy Shrimp Tacos",
-      "description": "Tacos filled with spicy shrimp, fresh slaw, and lime sauce.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501249/banh-taco-mexico-nhan-thit-thumb_35e6156da54d40abb08ef8106cddae33_agnvwg.webp",
+      "name": "Tacos tôm cay",
+      "description": "Tacos nhân tôm cay, coleslaw tươi và sốt chanh.",
       "author": "Carlos Gomez",
       "totalTime": "00:25",
       "preparationTime": "00:15",
@@ -885,9 +1302,9 @@
       "ingredients": [
         {
           "id": 5,
-          "name": "Almonds, raw",
+          "name": "Hạnh nhân sống",
           "source": "Eve",
-          "category": "Nuts",
+          "category": "Các loại hạt",
           "quantity": "100g",
           "macronutrients": {
             "energy": 579,
@@ -937,9 +1354,9 @@
         },
         {
           "id": 1,
-          "name": "Ackee, canned, drained",
+          "name": "Quả ackee đóng hộp, đã ráo",
           "source": "Alice",
-          "category": "Vegetables",
+          "category": "Rau củ",
           "quantity": "100g",
           "macronutrients": {
             "energy": 151,
@@ -991,7 +1408,7 @@
       "cookingMethods": [
         {
           "id": 7,
-          "contents": "Step 1 Cook shrimp with spices, assemble tacos with slaw and sauce."
+          "contents": "Bước 1 Nấu tôm với gia vị, lắp ráp tacos với coleslaw và sốt."
         }
       ],
       "category": [
@@ -1006,9 +1423,9 @@
     },
     {
       "id": 8,
-      "coverSrc": "https://picsum.photos/600/400?random=8",
-      "name": "Banana Oat Pancakes",
-      "description": "Fluffy pancakes made with banana and oats, perfect for breakfast.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501248/banh-chu%E1%BB%91i-y%E1%BA%BFn-m%E1%BA%A1ch-s%E1%BB%AFa-chua-b%E1%BA%B1ng-nckd-recipe-main-photo_ov5fwn.webp",
+      "name": "Bánh kếp chuối yến mạch",
+      "description": "Bánh kếp bông xốp làm từ chuối và yến mạch, hoàn hảo cho bữa sáng.",
       "author": "Olivia Nguyen",
       "totalTime": "00:20",
       "preparationTime": "00:10",
@@ -1017,9 +1434,9 @@
       "ingredients": [
         {
           "id": 6,
-          "name": "Spinach, raw",
+          "name": "Rau bina tươi",
           "source": "Frank",
-          "category": "Vegetables",
+          "category": "Rau củ",
           "quantity": "100g",
           "macronutrients": {
             "energy": 23,
@@ -1069,9 +1486,9 @@
         },
         {
           "id": 2,
-          "name": "Banana, raw",
+          "name": "Chuối tươi",
           "source": "Bob",
-          "category": "Fruits",
+          "category": "Trái cây",
           "quantity": "100g",
           "macronutrients": {
             "energy": 89,
@@ -1123,11 +1540,11 @@
       "cookingMethods": [
         {
           "id": 8,
-          "contents": "Step 1 Blend banana and oats, cook small pancakes on a non-stick pan."
+          "contents": "Bước 1 Xay nhuyễn chuối và yến mạch, chiên bánh kếp nhỏ trên chảo chống dính."
         },
         {
           "id": 1,
-          "contents": "Step 2 blablla."
+          "contents": "Bước 2 blablla."
         }
       ],
       "category": [
@@ -1142,9 +1559,9 @@
     },
     {
       "id": 9,
-      "coverSrc": "https://picsum.photos/600/400?random=9",
-      "name": "Creamy Tomato Basil Soup",
-      "description": "Comforting soup with tomatoes, cream, and fresh basil.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501249/cach-lam-sup-kem-ca-chua-hung-que-mon-chinh-874633725206_pvv415.webp",
+      "name": "Súp cà chua kem húng quế",
+      "description": "Món súp ấm áp với cà chua, kem và húng quế tươi.",
       "author": "Michael Ross",
       "totalTime": "00:45",
       "preparationTime": "00:20",
@@ -1153,9 +1570,9 @@
       "ingredients": [
         {
           "id": 7,
-          "name": "Milk, whole",
+          "name": "Sữa tươi nguyên kem",
           "source": "Grace",
-          "category": "Dairy",
+          "category": "Sữa và sản phẩm từ sữa",
           "quantity": "100ml",
           "macronutrients": {
             "energy": 61,
@@ -1205,9 +1622,9 @@
         },
         {
           "id": 4,
-          "name": "Oatmeal, cooked",
+          "name": "Yến mạch nấu chín",
           "source": "Daisy",
-          "category": "Grains",
+          "category": "Ngũ cốc",
           "quantity": "100g",
           "macronutrients": {
             "energy": 71,
@@ -1259,7 +1676,7 @@
       "cookingMethods": [
         {
           "id": 9,
-          "contents": "Step 1 Sauté onions and garlic, add tomatoes and simmer, blend and add cream."
+          "contents": "Bước 1 Xào hành tây và tỏi, thêm cà chua và hầm, xay nhuyễn rồi thêm kem."
         }
       ],
       "category": [
@@ -1273,9 +1690,9 @@
     },
     {
       "id": 10,
-      "coverSrc": "https://picsum.photos/600/400?random=10",
-      "name": "Classic Greek Salad",
-      "description": "Fresh salad with cucumbers, tomatoes, olives, and feta cheese.",
+      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760501249/img-product-200091_ogh0dx.webp",
+      "name": "Salad Hy Lạp cổ điển",
+      "description": "Salad tươi với dưa leo, cà chua, ô liu và phô mai feta.",
       "author": "Dimitris Kosta",
       "totalTime": "00:15",
       "preparationTime": "00:10",
@@ -1284,9 +1701,9 @@
       "ingredients": [
         {
           "id": 8,
-          "name": "Rice, white, cooked",
+          "name": "Cơm trắng nấu chín",
           "source": "Hannah",
-          "category": "Grains",
+          "category": "Ngũ cốc",
           "quantity": "100g",
           "macronutrients": {
             "energy": 130,
@@ -1336,9 +1753,9 @@
         },
         {
           "id": 2,
-          "name": "Banana, raw",
+          "name": "Chuối tươi",
           "source": "Bob",
-          "category": "Fruits",
+          "category": "Trái cây",
           "quantity": "100g",
           "macronutrients": {
             "energy": 89,
@@ -1390,7 +1807,7 @@
       "cookingMethods": [
         {
           "id": 10,
-          "contents": "Step 1 Chop vegetables, mix with dressing, and top with feta cheese."
+          "contents": "Bước 1 Cắt nhỏ rau củ, trộn với nước sốt, rắc phô mai feta lên trên."
         }
       ],
       "category": [
@@ -1402,973 +1819,32 @@
       "totalFat": 0.6,
       "totalCarbohydrate": 51,
       "totalProtein": 3.8
-    },
-    {
-      "id": 81051,
-      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760315759/bqv8ilsg1aukacbatgys.png",
-      "name": "Dang",
-      "description": "dfg",
-      "author": "alice",
-      "totalTime": "56",
-      "preparationTime": "4",
-      "finalWeight": "0456",
-      "portions": "0456",
-      "ingredients": [
-        {
-          "id": 1,
-          "name": "Ackee, canned, drained",
-          "source": "Alice",
-          "category": "Vegetables",
-          "quantity": "100g",
-          "macronutrients": {
-            "energy": 151,
-            "carbohydrate": 0.8,
-            "fat": 15.2,
-            "protein": 2.9
-          },
-          "micronutrients": {
-            "cholesterol": 0,
-            "fiber": null,
-            "sodium": 240,
-            "water": 76.7,
-            "vitaminA": null,
-            "vitaminB6": 0.06,
-            "vitaminB12": 0,
-            "vitaminC": 30,
-            "vitaminD": 0,
-            "vitaminE": null,
-            "vitaminK": null,
-            "starch": 0,
-            "lactose": 0,
-            "alcohol": null,
-            "caffeine": null,
-            "sugars": 0.8,
-            "calcium": 35,
-            "iron": 0.7,
-            "magnesium": 40,
-            "phosphorus": 47,
-            "potassium": 270,
-            "zinc": 0.6,
-            "copper": 0.27,
-            "fluoride": null,
-            "manganese": null,
-            "selenium": null,
-            "thiamin": 0.03,
-            "riboflavin": 0.07,
-            "niacin": 0.6,
-            "pantothenicAcid": null,
-            "folateTotal": 41,
-            "folicAcid": null,
-            "fattyAcidsTrans": 0,
-            "fattyAcidsSaturated": null,
-            "fattyAcidsMonounsaturated": null,
-            "fattyAcidsPolyunsaturated": null,
-            "chloride": 340
-          }
-        },
-        {
-          "id": 2,
-          "name": "Banana, raw",
-          "source": "Bob",
-          "category": "Fruits",
-          "quantity": "100g",
-          "macronutrients": {
-            "energy": 89,
-            "carbohydrate": 22.8,
-            "fat": 0.3,
-            "protein": 1.1
-          },
-          "micronutrients": {
-            "cholesterol": 0,
-            "fiber": 2.6,
-            "sodium": 1,
-            "water": 74.9,
-            "vitaminA": 64,
-            "vitaminB6": 0.37,
-            "vitaminB12": 0,
-            "vitaminC": 8.7,
-            "vitaminD": 0,
-            "vitaminE": 0.1,
-            "vitaminK": 0.5,
-            "starch": null,
-            "lactose": 0,
-            "alcohol": null,
-            "caffeine": null,
-            "sugars": 12.2,
-            "calcium": 5,
-            "iron": 0.3,
-            "magnesium": 27,
-            "phosphorus": 22,
-            "potassium": 358,
-            "zinc": 0.15,
-            "copper": 0.08,
-            "fluoride": null,
-            "manganese": 0.27,
-            "selenium": 1,
-            "thiamin": 0.03,
-            "riboflavin": 0.07,
-            "niacin": 0.67,
-            "pantothenicAcid": 0.33,
-            "folateTotal": 20,
-            "folicAcid": null,
-            "fattyAcidsTrans": 0,
-            "fattyAcidsSaturated": 0.11,
-            "fattyAcidsMonounsaturated": 0.03,
-            "fattyAcidsPolyunsaturated": 0.07,
-            "chloride": 50
-          }
-        }
-      ],
-      "cookingMethods": [
-        {
-          "contents": "u"
-        }
-      ],
-      "category": [
-        4
-      ],
-      "likes": 0,
-      "totalEnergy": 240,
-      "totalFat": 15.5,
-      "totalCarbohydrate": 23.6,
-      "totalProtein": 4
-    },
-    {
-      "id": 75730,
-      "coverSrc": "https://res.cloudinary.com/cloudinarydangtoan/image/upload/v1760317691/uenuhdkb1ta1aw2yphm3.png",
-      "name": "nnn",
-      "description": "bbb",
-      "author": "alice",
-      "totalTime": "23",
-      "preparationTime": "34",
-      "finalWeight": "34",
-      "portions": "2",
-      "ingredients": [
-        {
-          "id": 1,
-          "name": "Ackee, canned, drained",
-          "source": "Alice",
-          "category": "Vegetables",
-          "quantity": "100g",
-          "macronutrients": {
-            "energy": 151,
-            "carbohydrate": 0.8,
-            "fat": 15.2,
-            "protein": 2.9
-          },
-          "micronutrients": {
-            "cholesterol": 0,
-            "fiber": null,
-            "sodium": 240,
-            "water": 76.7,
-            "vitaminA": null,
-            "vitaminB6": 0.06,
-            "vitaminB12": 0,
-            "vitaminC": 30,
-            "vitaminD": 0,
-            "vitaminE": null,
-            "vitaminK": null,
-            "starch": 0,
-            "lactose": 0,
-            "alcohol": null,
-            "caffeine": null,
-            "sugars": 0.8,
-            "calcium": 35,
-            "iron": 0.7,
-            "magnesium": 40,
-            "phosphorus": 47,
-            "potassium": 270,
-            "zinc": 0.6,
-            "copper": 0.27,
-            "fluoride": null,
-            "manganese": null,
-            "selenium": null,
-            "thiamin": 0.03,
-            "riboflavin": 0.07,
-            "niacin": 0.6,
-            "pantothenicAcid": null,
-            "folateTotal": 41,
-            "folicAcid": null,
-            "fattyAcidsTrans": 0,
-            "fattyAcidsSaturated": null,
-            "fattyAcidsMonounsaturated": null,
-            "fattyAcidsPolyunsaturated": null,
-            "chloride": 340
-          }
-        },
-        {
-          "id": 3,
-          "name": "Chicken breast, grilled",
-          "source": "Charlie",
-          "category": "Protein",
-          "quantity": "100g",
-          "macronutrients": {
-            "energy": 165,
-            "carbohydrate": 0,
-            "fat": 3.6,
-            "protein": 31
-          },
-          "micronutrients": {
-            "cholesterol": 85,
-            "fiber": null,
-            "sodium": 74,
-            "water": 65.3,
-            "vitaminA": 13,
-            "vitaminB6": 0.64,
-            "vitaminB12": 0.3,
-            "vitaminC": 0,
-            "vitaminD": 0.1,
-            "vitaminE": 0.3,
-            "vitaminK": null,
-            "starch": null,
-            "lactose": 0,
-            "alcohol": null,
-            "caffeine": null,
-            "sugars": 0,
-            "calcium": 15,
-            "iron": 1,
-            "magnesium": 29,
-            "phosphorus": 220,
-            "potassium": 256,
-            "zinc": 1,
-            "copper": 0.04,
-            "fluoride": null,
-            "manganese": null,
-            "selenium": 27.6,
-            "thiamin": 0.07,
-            "riboflavin": 0.1,
-            "niacin": 13.7,
-            "pantothenicAcid": 1.1,
-            "folateTotal": 4,
-            "folicAcid": null,
-            "fattyAcidsTrans": 0,
-            "fattyAcidsSaturated": 1,
-            "fattyAcidsMonounsaturated": 1.2,
-            "fattyAcidsPolyunsaturated": 0.7,
-            "chloride": 60
-          }
-        },
-        {
-          "id": 4,
-          "name": "Oatmeal, cooked",
-          "source": "Daisy",
-          "category": "Grains",
-          "quantity": "100g",
-          "macronutrients": {
-            "energy": 71,
-            "carbohydrate": 12,
-            "fat": 1.5,
-            "protein": 2.5
-          },
-          "micronutrients": {
-            "cholesterol": 0,
-            "fiber": 1.7,
-            "sodium": 49,
-            "water": 84,
-            "vitaminA": null,
-            "vitaminB6": 0.03,
-            "vitaminB12": 0,
-            "vitaminC": 0,
-            "vitaminD": 0,
-            "vitaminE": 0.1,
-            "vitaminK": null,
-            "starch": null,
-            "lactose": 0,
-            "alcohol": null,
-            "caffeine": null,
-            "sugars": 0.5,
-            "calcium": 80,
-            "iron": 0.9,
-            "magnesium": 27,
-            "phosphorus": 77,
-            "potassium": 61,
-            "zinc": 0.7,
-            "copper": 0.05,
-            "fluoride": null,
-            "manganese": 0.5,
-            "selenium": null,
-            "thiamin": 0.07,
-            "riboflavin": 0.06,
-            "niacin": 0.2,
-            "pantothenicAcid": null,
-            "folateTotal": 6,
-            "folicAcid": null,
-            "fattyAcidsTrans": 0,
-            "fattyAcidsSaturated": 0.3,
-            "fattyAcidsMonounsaturated": 0.5,
-            "fattyAcidsPolyunsaturated": 0.3,
-            "chloride": 30
-          }
-        }
-      ],
-      "cookingMethods": [
-        {
-          "contents": "hhh"
-        },
-        {
-          "contents": "hhh"
-        }
-      ],
-      "category": [
-        4
-      ],
-      "likes": 0,
-      "totalEnergy": 387,
-      "totalFat": 20.3,
-      "totalCarbohydrate": 12.8,
-      "totalProtein": 36.4
-    }
-  ],
-  "foods": [
-    {
-      "id": 1,
-      "name": "Ackee, canned, drained",
-      "source": "Alice",
-      "category": "Vegetables",
-      "quantity": "100g",
-      "macronutrients": {
-        "energy": 151,
-        "carbohydrate": 0.8,
-        "fat": 15.2,
-        "protein": 2.9
-      },
-      "micronutrients": {
-        "cholesterol": 0,
-        "fiber": null,
-        "sodium": 240,
-        "water": 76.7,
-        "vitaminA": null,
-        "vitaminB6": 0.06,
-        "vitaminB12": 0,
-        "vitaminC": 30,
-        "vitaminD": 0,
-        "vitaminE": null,
-        "vitaminK": null,
-        "starch": 0,
-        "lactose": 0,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": 0.8,
-        "calcium": 35,
-        "iron": 0.7,
-        "magnesium": 40,
-        "phosphorus": 47,
-        "potassium": 270,
-        "zinc": 0.6,
-        "copper": 0.27,
-        "fluoride": null,
-        "manganese": null,
-        "selenium": null,
-        "thiamin": 0.03,
-        "riboflavin": 0.07,
-        "niacin": 0.6,
-        "pantothenicAcid": null,
-        "folateTotal": 41,
-        "folicAcid": null,
-        "fattyAcidsTrans": 0,
-        "fattyAcidsSaturated": null,
-        "fattyAcidsMonounsaturated": null,
-        "fattyAcidsPolyunsaturated": null,
-        "chloride": 340
-      }
-    },
-    {
-      "id": 2,
-      "name": "Banana, raw",
-      "source": "Bob",
-      "category": "Fruits",
-      "quantity": "100g",
-      "macronutrients": {
-        "energy": 89,
-        "carbohydrate": 22.8,
-        "fat": 0.3,
-        "protein": 1.1
-      },
-      "micronutrients": {
-        "cholesterol": 0,
-        "fiber": 2.6,
-        "sodium": 1,
-        "water": 74.9,
-        "vitaminA": 64,
-        "vitaminB6": 0.37,
-        "vitaminB12": 0,
-        "vitaminC": 8.7,
-        "vitaminD": 0,
-        "vitaminE": 0.1,
-        "vitaminK": 0.5,
-        "starch": null,
-        "lactose": 0,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": 12.2,
-        "calcium": 5,
-        "iron": 0.3,
-        "magnesium": 27,
-        "phosphorus": 22,
-        "potassium": 358,
-        "zinc": 0.15,
-        "copper": 0.08,
-        "fluoride": null,
-        "manganese": 0.27,
-        "selenium": 1,
-        "thiamin": 0.03,
-        "riboflavin": 0.07,
-        "niacin": 0.67,
-        "pantothenicAcid": 0.33,
-        "folateTotal": 20,
-        "folicAcid": null,
-        "fattyAcidsTrans": 0,
-        "fattyAcidsSaturated": 0.11,
-        "fattyAcidsMonounsaturated": 0.03,
-        "fattyAcidsPolyunsaturated": 0.07,
-        "chloride": 50
-      }
-    },
-    {
-      "id": 3,
-      "name": "Chicken breast, grilled",
-      "source": "Charlie",
-      "category": "Protein",
-      "quantity": "100g",
-      "macronutrients": {
-        "energy": 165,
-        "carbohydrate": 0,
-        "fat": 3.6,
-        "protein": 31
-      },
-      "micronutrients": {
-        "cholesterol": 85,
-        "fiber": null,
-        "sodium": 74,
-        "water": 65.3,
-        "vitaminA": 13,
-        "vitaminB6": 0.64,
-        "vitaminB12": 0.3,
-        "vitaminC": 0,
-        "vitaminD": 0.1,
-        "vitaminE": 0.3,
-        "vitaminK": null,
-        "starch": null,
-        "lactose": 0,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": 0,
-        "calcium": 15,
-        "iron": 1,
-        "magnesium": 29,
-        "phosphorus": 220,
-        "potassium": 256,
-        "zinc": 1,
-        "copper": 0.04,
-        "fluoride": null,
-        "manganese": null,
-        "selenium": 27.6,
-        "thiamin": 0.07,
-        "riboflavin": 0.1,
-        "niacin": 13.7,
-        "pantothenicAcid": 1.1,
-        "folateTotal": 4,
-        "folicAcid": null,
-        "fattyAcidsTrans": 0,
-        "fattyAcidsSaturated": 1,
-        "fattyAcidsMonounsaturated": 1.2,
-        "fattyAcidsPolyunsaturated": 0.7,
-        "chloride": 60
-      }
-    },
-    {
-      "id": 4,
-      "name": "Oatmeal, cooked",
-      "source": "Daisy",
-      "category": "Grains",
-      "quantity": "100g",
-      "macronutrients": {
-        "energy": 71,
-        "carbohydrate": 12,
-        "fat": 1.5,
-        "protein": 2.5
-      },
-      "micronutrients": {
-        "cholesterol": 0,
-        "fiber": 1.7,
-        "sodium": 49,
-        "water": 84,
-        "vitaminA": null,
-        "vitaminB6": 0.03,
-        "vitaminB12": 0,
-        "vitaminC": 0,
-        "vitaminD": 0,
-        "vitaminE": 0.1,
-        "vitaminK": null,
-        "starch": null,
-        "lactose": 0,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": 0.5,
-        "calcium": 80,
-        "iron": 0.9,
-        "magnesium": 27,
-        "phosphorus": 77,
-        "potassium": 61,
-        "zinc": 0.7,
-        "copper": 0.05,
-        "fluoride": null,
-        "manganese": 0.5,
-        "selenium": null,
-        "thiamin": 0.07,
-        "riboflavin": 0.06,
-        "niacin": 0.2,
-        "pantothenicAcid": null,
-        "folateTotal": 6,
-        "folicAcid": null,
-        "fattyAcidsTrans": 0,
-        "fattyAcidsSaturated": 0.3,
-        "fattyAcidsMonounsaturated": 0.5,
-        "fattyAcidsPolyunsaturated": 0.3,
-        "chloride": 30
-      }
-    },
-    {
-      "id": 5,
-      "name": "Almonds, raw",
-      "source": "Eve",
-      "category": "Nuts",
-      "quantity": "100g",
-      "macronutrients": {
-        "energy": 579,
-        "carbohydrate": 21.6,
-        "fat": 49.9,
-        "protein": 21.1
-      },
-      "micronutrients": {
-        "cholesterol": 0,
-        "fiber": 12.5,
-        "sodium": 1,
-        "water": 4.4,
-        "vitaminA": 1,
-        "vitaminB6": 0.14,
-        "vitaminB12": 0,
-        "vitaminC": 0,
-        "vitaminD": 0,
-        "vitaminE": 25.6,
-        "vitaminK": 0,
-        "starch": null,
-        "lactose": 0,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": 4.4,
-        "calcium": 269,
-        "iron": 3.7,
-        "magnesium": 270,
-        "phosphorus": 481,
-        "potassium": 733,
-        "zinc": 3.1,
-        "copper": 1,
-        "fluoride": null,
-        "manganese": 2.2,
-        "selenium": 4,
-        "thiamin": 0.21,
-        "riboflavin": 1.14,
-        "niacin": 3.4,
-        "pantothenicAcid": 0.47,
-        "folateTotal": 44,
-        "folicAcid": null,
-        "fattyAcidsTrans": 0,
-        "fattyAcidsSaturated": 3.7,
-        "fattyAcidsMonounsaturated": 31.6,
-        "fattyAcidsPolyunsaturated": 12.3,
-        "chloride": 45
-      }
-    },
-    {
-      "id": 6,
-      "name": "Spinach, raw",
-      "source": "Frank",
-      "category": "Vegetables",
-      "quantity": "100g",
-      "macronutrients": {
-        "energy": 23,
-        "carbohydrate": 3.6,
-        "fat": 0.4,
-        "protein": 2.9
-      },
-      "micronutrients": {
-        "cholesterol": 0,
-        "fiber": 2.2,
-        "sodium": 79,
-        "water": 91.4,
-        "vitaminA": 469,
-        "vitaminB6": 0.19,
-        "vitaminB12": 0,
-        "vitaminC": 28,
-        "vitaminD": 0,
-        "vitaminE": 2,
-        "vitaminK": 483,
-        "starch": null,
-        "lactose": 0,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": 0.4,
-        "calcium": 99,
-        "iron": 2.7,
-        "magnesium": 79,
-        "phosphorus": 49,
-        "potassium": 558,
-        "zinc": 0.5,
-        "copper": 0.13,
-        "fluoride": null,
-        "manganese": 0.9,
-        "selenium": 1,
-        "thiamin": 0.08,
-        "riboflavin": 0.19,
-        "niacin": 0.7,
-        "pantothenicAcid": 0.07,
-        "folateTotal": 194,
-        "folicAcid": null,
-        "fattyAcidsTrans": 0,
-        "fattyAcidsSaturated": 0.06,
-        "fattyAcidsMonounsaturated": 0.01,
-        "fattyAcidsPolyunsaturated": 0.16,
-        "chloride": 55
-      }
-    },
-    {
-      "id": 7,
-      "name": "Milk, whole",
-      "source": "Grace",
-      "category": "Dairy",
-      "quantity": "100ml",
-      "macronutrients": {
-        "energy": 61,
-        "carbohydrate": 4.8,
-        "fat": 3.3,
-        "protein": 3.2
-      },
-      "micronutrients": {
-        "cholesterol": 14,
-        "fiber": null,
-        "sodium": 43,
-        "water": 88.1,
-        "vitaminA": 46,
-        "vitaminB6": 0.04,
-        "vitaminB12": 0.45,
-        "vitaminC": 0.9,
-        "vitaminD": 0.1,
-        "vitaminE": 0.1,
-        "vitaminK": null,
-        "starch": null,
-        "lactose": 4.8,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": 4.8,
-        "calcium": 113,
-        "iron": 0.03,
-        "magnesium": 10,
-        "phosphorus": 84,
-        "potassium": 132,
-        "zinc": 0.4,
-        "copper": 0.02,
-        "fluoride": null,
-        "manganese": null,
-        "selenium": 1,
-        "thiamin": 0.04,
-        "riboflavin": 0.18,
-        "niacin": 0.1,
-        "pantothenicAcid": 0.35,
-        "folateTotal": 5,
-        "folicAcid": null,
-        "fattyAcidsTrans": 0.1,
-        "fattyAcidsSaturated": 1.9,
-        "fattyAcidsMonounsaturated": 0.8,
-        "fattyAcidsPolyunsaturated": 0.1,
-        "chloride": 100
-      }
-    },
-    {
-      "id": 8,
-      "name": "Rice, white, cooked",
-      "source": "Hannah",
-      "category": "Grains",
-      "quantity": "100g",
-      "macronutrients": {
-        "energy": 130,
-        "carbohydrate": 28.2,
-        "fat": 0.3,
-        "protein": 2.7
-      },
-      "micronutrients": {
-        "cholesterol": 0,
-        "fiber": 0.4,
-        "sodium": 1,
-        "water": 68.4,
-        "vitaminA": null,
-        "vitaminB6": 0.09,
-        "vitaminB12": 0,
-        "vitaminC": 0,
-        "vitaminD": 0,
-        "vitaminE": 0.1,
-        "vitaminK": null,
-        "starch": 27.9,
-        "lactose": 0,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": 0.1,
-        "calcium": 10,
-        "iron": 0.2,
-        "magnesium": 12,
-        "phosphorus": 43,
-        "potassium": 35,
-        "zinc": 0.4,
-        "copper": 0.04,
-        "fluoride": null,
-        "manganese": 0.6,
-        "selenium": 7,
-        "thiamin": 0.02,
-        "riboflavin": 0.01,
-        "niacin": 0.4,
-        "pantothenicAcid": 0.3,
-        "folateTotal": 8,
-        "folicAcid": null,
-        "fattyAcidsTrans": 0,
-        "fattyAcidsSaturated": 0.1,
-        "fattyAcidsMonounsaturated": 0.1,
-        "fattyAcidsPolyunsaturated": 0.1,
-        "chloride": 40
-      }
-    },
-    {
-      "id": 3636,
-      "name": "sssssss",
-      "source": "alice",
-      "category": "Vegetables",
-      "quantity": "100",
-      "macronutrients": {
-        "energy": 0,
-        "carbohydrate": 0,
-        "fat": 0,
-        "protein": 0
-      },
-      "micronutrients": {
-        "cholesterol": null,
-        "fiber": null,
-        "sodium": null,
-        "water": null,
-        "vitaminA": null,
-        "vitaminB6": null,
-        "vitaminB12": null,
-        "vitaminC": null,
-        "vitaminD": null,
-        "vitaminE": null,
-        "vitaminK": null,
-        "starch": null,
-        "lactose": null,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": null,
-        "calcium": null,
-        "iron": null,
-        "magnesium": null,
-        "phosphorus": null,
-        "potassium": null,
-        "zinc": null,
-        "copper": null,
-        "fluoride": null,
-        "manganese": null,
-        "selenium": null,
-        "thiamin": null,
-        "riboflavin": null,
-        "niacin": null,
-        "pantothenicAcid": null,
-        "folateTotal": null,
-        "folicAcid": null,
-        "fattyAcidsTrans": null,
-        "fattyAcidsSaturated": null,
-        "fattyAcidsMonounsaturated": null,
-        "fattyAcidsPolyunsaturated": null,
-        "chloride": null
-      }
-    },
-    {
-      "id": 4753,
-      "name": "adsssd",
-      "source": "alice",
-      "category": "",
-      "quantity": "100",
-      "macronutrients": {
-        "energy": 0,
-        "carbohydrate": 0,
-        "fat": 0,
-        "protein": 0
-      },
-      "micronutrients": {
-        "cholesterol": null,
-        "fiber": null,
-        "sodium": null,
-        "water": null,
-        "vitaminA": null,
-        "vitaminB6": null,
-        "vitaminB12": null,
-        "vitaminC": null,
-        "vitaminD": null,
-        "vitaminE": null,
-        "vitaminK": null,
-        "starch": null,
-        "lactose": null,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": null,
-        "calcium": null,
-        "iron": null,
-        "magnesium": null,
-        "phosphorus": null,
-        "potassium": null,
-        "zinc": null,
-        "copper": null,
-        "fluoride": null,
-        "manganese": null,
-        "selenium": null,
-        "thiamin": null,
-        "riboflavin": null,
-        "niacin": null,
-        "pantothenicAcid": null,
-        "folateTotal": null,
-        "folicAcid": null,
-        "fattyAcidsTrans": null,
-        "fattyAcidsSaturated": null,
-        "fattyAcidsMonounsaturated": null,
-        "fattyAcidsPolyunsaturated": null,
-        "chloride": null
-      }
-    },
-    {
-      "id": 3351,
-      "name": "uee",
-      "source": "alice",
-      "category": "",
-      "quantity": "100",
-      "macronutrients": {
-        "energy": 0,
-        "carbohydrate": 0,
-        "fat": 0,
-        "protein": 0
-      },
-      "micronutrients": {
-        "cholesterol": null,
-        "fiber": null,
-        "sodium": null,
-        "water": null,
-        "vitaminA": null,
-        "vitaminB6": null,
-        "vitaminB12": null,
-        "vitaminC": null,
-        "vitaminD": null,
-        "vitaminE": null,
-        "vitaminK": null,
-        "starch": null,
-        "lactose": null,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": null,
-        "calcium": null,
-        "iron": null,
-        "magnesium": null,
-        "phosphorus": null,
-        "potassium": null,
-        "zinc": null,
-        "copper": null,
-        "fluoride": null,
-        "manganese": null,
-        "selenium": null,
-        "thiamin": null,
-        "riboflavin": null,
-        "niacin": null,
-        "pantothenicAcid": null,
-        "folateTotal": null,
-        "folicAcid": null,
-        "fattyAcidsTrans": null,
-        "fattyAcidsSaturated": null,
-        "fattyAcidsMonounsaturated": null,
-        "fattyAcidsPolyunsaturated": null,
-        "chloride": null
-      }
-    },
-    {
-      "id": 3755,
-      "name": "ssdd",
-      "source": "alice",
-      "category": "",
-      "quantity": "100",
-      "macronutrients": {
-        "energy": 0,
-        "carbohydrate": 0,
-        "fat": 0,
-        "protein": 0
-      },
-      "micronutrients": {
-        "cholesterol": null,
-        "fiber": null,
-        "sodium": null,
-        "water": null,
-        "vitaminA": null,
-        "vitaminB6": null,
-        "vitaminB12": null,
-        "vitaminC": null,
-        "vitaminD": null,
-        "vitaminE": null,
-        "vitaminK": null,
-        "starch": null,
-        "lactose": null,
-        "alcohol": null,
-        "caffeine": null,
-        "sugars": null,
-        "calcium": null,
-        "iron": null,
-        "magnesium": null,
-        "phosphorus": null,
-        "potassium": null,
-        "zinc": null,
-        "copper": null,
-        "fluoride": null,
-        "manganese": null,
-        "selenium": null,
-        "thiamin": null,
-        "riboflavin": null,
-        "niacin": null,
-        "pantothenicAcid": null,
-        "folateTotal": null,
-        "folicAcid": null,
-        "fattyAcidsTrans": null,
-        "fattyAcidsSaturated": null,
-        "fattyAcidsMonounsaturated": null,
-        "fattyAcidsPolyunsaturated": null,
-        "chloride": null
-      }
     }
   ],
   "categoryFoods": [
     {
       "id": 1,
-      "name": "Grains"
+      "name": "Ngũ cốc"
     },
     {
       "id": 2,
-      "name": "Dairy"
+      "name": "Sữa và các sản phẩm từ sữa"
     },
     {
       "id": 3,
-      "name": "Vegetables"
+      "name": "Rau củ"
     },
     {
       "id": 4,
-      "name": "Nuts"
+      "name": "Hạt và các loại hạt khô"
     },
     {
       "id": 5,
-      "name": "Fruits"
+      "name": "Trái cây"
     },
     {
       "id": 6,
-      "name": "Protein"
+      "name": "Thực phẩm giàu đạm"
     }
   ]
 }

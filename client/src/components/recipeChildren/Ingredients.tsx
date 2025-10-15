@@ -9,26 +9,24 @@ import { Table, Button } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import Feature from "../Feature";
 import { useAppDispatch, useAppSelector } from "../../hooks/useRedux";
-import { getAllFoods } from "../../api/food.api";
 import { createNewRecipes } from "../../redux/slices/recipes.slice";
 import type { AccountI, FoodI } from "../../utils/type.util";
 import PaginationPage from "../PaginationPage";
 import { motion, AnimatePresence } from "framer-motion";
+import { changePage } from "../../redux/slices/food.slice";
 
 export default function Ingredients() {
   const { recipe, newRecipes } = useAppSelector((state) => state.recipe);
-  const { data: foods } = useAppSelector((state) => state.food);
+  const {
+    data: foods,
+    page,
+    limit,
+    total,
+  } = useAppSelector((state) => state.food);
 
   const [isOpen, setIsOpen] = useState(true);
 
   const dispatch = useAppDispatch();
-
-  const [current, setCurrent] = useState(1);
-  const [pageSize, setPageSize] = useState(5);
-
-  const startIndex = (current - 1) * pageSize;
-  const endIndex = startIndex + pageSize;
-  const currentData = foods.slice(startIndex, endIndex);
 
   const [foodAdd, setFoodAdd] = useState<FoodI[]>([]);
   const [totalE, setTotalE] = useState<number>(0);
@@ -42,20 +40,22 @@ export default function Ingredients() {
   ) as AccountI | null;
   const myRecipe = recipe?.author === accountNow?.username;
 
-  const handleCurrent = (page: number) => {
-    setCurrent(page);
-  };
-
   const handleDelete = (value: FoodI) => {
     if (foodAdd.length === 0) return;
     setFoodAdd(foodAdd.filter((item) => item.id !== value.id));
   };
 
-  useEffect(() => {
-    dispatch(getAllFoods());
-    setCurrent(1);
-    setPageSize(9);
-  }, [dispatch]);
+  const handleCurrent = (newPage: number) => {
+    dispatch(changePage(newPage));
+  };
+
+  // useEffect(() => {
+  //   // if (foods.length === 0) {
+  //   //   dispatch(getAllFoods());
+  //   // }
+  //   setCurrent(1);
+  //   setPageSize(9);
+  // }, [dispatch]);
 
   useEffect(() => {
     const totalEnergy = foodAdd.reduce(
@@ -246,7 +246,7 @@ export default function Ingredients() {
 
                   <Table
                     columns={columns}
-                    dataSource={currentData}
+                    dataSource={foods}
                     pagination={false}
                     className="ingredients-table"
                     onRow={(record) => ({
@@ -263,9 +263,9 @@ export default function Ingredients() {
 
                   <div className="flex justify-center mt-4">
                     <PaginationPage
-                      current={current}
-                      pageSize={pageSize}
-                      length={foods.length}
+                      current={page}
+                      pageSize={limit}
+                      length={total}
                       handleCurrent={handleCurrent}
                     />
                   </div>

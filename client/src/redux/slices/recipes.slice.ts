@@ -55,7 +55,7 @@ const recipeSlice = createSlice({
     },
     createNewRecipes(state, action) {
       state.newRecipes = action.payload;
-      console.log(state.newRecipes);
+      // console.log(state.newRecipes);
     },
     setNewREcipes(state) {
       state.newRecipes = {
